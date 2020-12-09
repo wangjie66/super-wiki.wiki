@@ -32,7 +32,7 @@ yum install iptables-services
 service iptables restart
 systemctl enable iptables.service
 执行iptables.sh 导入防火墙规则
-具体的可以查看[这里](CentOS-firewall.md)
+具体的可以查看[这里](./CentOS-firewall)
 
 
 
