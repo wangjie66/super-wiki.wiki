@@ -16,3 +16,16 @@
 
 ##进入mysql
 mysql -uroot -proot
+
+
+##遇见的问题
+###Mysql 8连接报错 2059 - Authentication plugin 'caching_sha2_password' cannot be loaded:
+
+//修改加密规则<br>
+ALTER USER 'root'@'%' IDENTIFIED BY 'root' PASSWORD EXPIRE NEVER; 
+
+//修改密码<br>
+ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'root';  #修改密码
+
+//刷新<br>
+FLUSH PRIVILEGES
