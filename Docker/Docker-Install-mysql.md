@@ -25,7 +25,7 @@ mysql -uroot -proot
 ALTER USER 'root'@'%' IDENTIFIED BY 'root' PASSWORD EXPIRE NEVER; 
 
 //修改密码<br>
-ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'root';  #修改密码
+ALTER USER 'root'@'%' IDENTIFIED WITH mysql_native_password BY 'root';  
 
 //刷新<br>
 FLUSH PRIVILEGES
