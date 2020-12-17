@@ -31,7 +31,7 @@ docker pull tomcat
 
 ###消息队列
 docker pull rabbitmq      <br>
-docker pull activeMQ      <br>
+docker pull activemq     <br>
 docker pull wurstmeister/kafka:latest
 
 ###注册中心
