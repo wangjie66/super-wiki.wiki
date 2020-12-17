@@ -3,12 +3,14 @@
 
 ##1、准备
 
+####切换阿里镜像【非必须】
+· curl -o /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo
+
 · CentOS7能上外网
 
 · yum -y install gcc
 
 · yum -y install gcc-c++
-
 
 ##2、安装
 
