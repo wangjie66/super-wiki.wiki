@@ -37,6 +37,7 @@ docker pull wurstmeister/kafka:latest
 ###注册中心
 docker pull zookeeper
 docker pull springcloud/eureka
+docker pull nacos/nacos-server
 
 ###代理服务器
 docker pull nginx
