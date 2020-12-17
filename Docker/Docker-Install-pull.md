@@ -2,7 +2,7 @@
 
 
 ###切换镜像源
-vi /etc/docker/daemon.json
+vi /etc/docker/daemon.json 如果没有新建这个文件即可
 
 ·修改   "registry-mirrors": ["http://hub-mirror.c.163.com"]
 
