@@ -27,7 +27,7 @@ https://cr.console.aliyun.com/
 
 
 ###应用服务器
-docker pull tomcat
+docker pull tomcat:9.0-jdk8-corretto
 
 ###消息队列
 docker pull rabbitmq      <br>

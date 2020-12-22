@@ -12,3 +12,5 @@
 
 6、[安装RabbitMQ](./Docker-Install-rabbitmq)
 
+7、[安装redis](./Docker-Install-redis)
+
